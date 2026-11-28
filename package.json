@@ -1,0 +1,20 @@
+{
+  "name": "jurinas-homepage-98",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "tsc --noEmit",
+    "build": "node src/build/build.ts"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "dependencies": {
+    "98.css": "0.1.21"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.2",
+    "esbuild": "0.28.2",
+    "typescript": "~5.9.3"
+  }
+}
